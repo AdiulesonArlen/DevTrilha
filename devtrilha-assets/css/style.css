@@ -11,12 +11,16 @@ h1 {
   border: 2px solid #5b4bdb;
 }
 
-header,
+header {
+  border-bottom: 3px solid #5b4bdb;
+}
+
+
 footer {
   border: 1px solid #1e1b3a;
 }
 
 span {
-  color: #5b4bdb;
-  border: 1px dashed #5b4bdb;
+  color: #e4e0ff;
+  background-color: #5b4bdb;
 }
