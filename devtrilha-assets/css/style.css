@@ -16,3 +16,7 @@ footer {
   border: 1px solid #1e1b3a;
 }
 
+span {
+  color: #5b4bdb;
+  border: 1px dashed #5b4bdb;
+}
