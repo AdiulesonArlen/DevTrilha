@@ -1,0 +1,18 @@
+/* Estilos base - DevTrilha */
+
+body {
+  font-family: 'Source Code Pro', 'JetBrains Mono', 'Fira Code', monospace;
+  background-color: #e4e0ff;
+  color: #1e1b3a;
+}
+
+h1 {
+  color: #5b4bdb;
+  border: 2px solid #5b4bdb;
+}
+
+header,
+footer {
+  border: 1px solid #1e1b3a;
+}
+
